@@ -1,71 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="276" viewBox="0 0 880 276" fill="none" role="img" aria-label="Yihong Chen — Builder, AI Developer Tools, Robotics and RL, NUS">
-  <defs>
-    <clipPath id="hero-clip-dark">
-      <rect x="14" y="2" width="852" height="272" rx="24"/>
-    </clipPath>
-    <radialGradient id="g1-dark" cx="12%" cy="14%" r="58%">
-      <stop offset="0%" stop-color="#2997FF" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#2997FF" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="g2-dark" cx="88%" cy="12%" r="52%">
-      <stop offset="0%" stop-color="#5E5CE6" stop-opacity="0.11"/>
-      <stop offset="100%" stop-color="#5E5CE6" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="g3-dark" cx="78%" cy="95%" r="48%">
-      <stop offset="0%" stop-color="#30D158" stop-opacity="0.08"/>
-      <stop offset="100%" stop-color="#30D158" stop-opacity="0"/>
-    </radialGradient>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="220" viewBox="0 0 880 220" fill="none" role="img" aria-label="Yihong Chen — National University of Singapore">
+  <!-- Pure Apple Surface -->
+  <rect x="14" y="2" width="852" height="216" rx="20" fill="#161618" stroke="#2C2C2E" stroke-width="1"/>
 
-  <!-- Main Bento Canvas -->
-  <g clip-path="url(#hero-clip-dark)">
-    <rect x="14" y="2" width="852" height="272" rx="24" fill="#111114"/>
-    <rect x="14" y="2" width="852" height="272" fill="url(#g1-dark)"/>
-    <rect x="14" y="2" width="852" height="272" fill="url(#g2-dark)"/>
-    <rect x="14" y="2" width="852" height="272" fill="url(#g3-dark)"/>
-  </g>
-  <rect x="14" y="2" width="852" height="272" rx="24" stroke="#2C2C2E" stroke-width="1"/>
+  <!-- Top Quiet Metadata -->
+  <text x="54" y="46" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', Arial, sans-serif" font-size="12.5" font-weight="500" letter-spacing="0.05" fill="#8E8E93">National University of Singapore</text>
+  <text x="826" y="46" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', Arial, sans-serif" font-size="12.5" font-weight="400" fill="#8E8E93">Singapore</text>
 
-  <!-- Top Row Pills -->
-  <g transform="translate(50, 30)">
-    <!-- Handle Pill -->
-    <rect x="0" y="0" width="166" height="30" rx="15" fill="#F5F5F7"/>
-    <text x="83" y="19" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" fill="#111114">@yihongchen772-alt</text>
+  <!-- Primary Editorial Title -->
+  <text x="54" y="102" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', Arial, sans-serif" font-size="40" font-weight="600" letter-spacing="-1.2" fill="#F5F5F7">Yihong Chen</text>
 
-    <!-- Status Pill -->
-    <rect x="176" y="0" width="228" height="30" rx="15" fill="#1C1C1F" stroke="#2C2C2E" stroke-width="1"/>
-    <circle cx="193" cy="15" r="4.2" fill="#30D158"/>
-    <text x="206" y="19" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', Arial, sans-serif" font-size="12" font-weight="500" fill="#A1A1A6">Open Source · Singapore / NUS</text>
-  </g>
+  <!-- Understated Engineering Summary -->
+  <text x="54" y="135" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', Arial, sans-serif" font-size="15.5" font-weight="400" letter-spacing="-0.15" fill="#A1A1A6">Building local-first software, developer CLIs, and RL controllers for real hardware.</text>
 
-  <!-- Minimal Monogram Badge on Top Right (right edge at 830) -->
-  <g transform="translate(786, 28)">
-    <rect x="0" y="0" width="44" height="34" rx="11" fill="#161618" stroke="#2C2C2E" stroke-width="1"/>
-    <text x="22" y="21.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="-0.3" fill="#F5F5F7">YC</text>
-  </g>
+  <!-- Hairline Divider -->
+  <line x1="54" y1="166" x2="826" y2="166" stroke="#262629" stroke-width="1"/>
 
-  <!-- Hero Title & Tagline -->
-  <text x="50" y="114" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="-1.2" fill="#F5F5F7">Yihong Chen</text>
-  <text x="50" y="144" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', Arial, sans-serif" font-size="16" font-weight="500" letter-spacing="-0.2" fill="#A1A1A6">Builder · AI Developer Tools · Robotics &amp; RL · National University of Singapore</text>
+  <!-- Quiet Bottom Row -->
+  <text x="54" y="193" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', Arial, sans-serif" font-size="12.5"><tspan font-weight="500" fill="#2997FF">yihongchen772-alt.github.io</tspan><tspan dx="8" font-weight="400" fill="#8E8E93">·  Engineering &amp; Software</tspan></text>
 
-  <!-- Bottom 3-Pill Focus Bar (x=50 to 830 -> width=780; 3 x 250 + 2 x 15) -->
-  <g transform="translate(50, 174)">
-    <!-- Pill 1 -->
-    <rect x="0" y="0" width="250" height="68" rx="16" fill="#161618" stroke="#2C2C2E" stroke-width="1"/>
-    <circle cx="19" cy="24" r="4.2" fill="#2997FF"/>
-    <text x="31" y="28" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="0.4" fill="#64B5FF">AI AGENT TOOLING</text>
-    <text x="16" y="51" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', Arial, sans-serif" font-size="13" font-weight="600" fill="#F5F5F7">tokenfat · CLI, Hooks &amp; MCP</text>
-
-    <!-- Pill 2 -->
-    <rect x="265" y="0" width="250" height="68" rx="16" fill="#161618" stroke="#2C2C2E" stroke-width="1"/>
-    <circle cx="284" cy="24" r="4.2" fill="#30D158"/>
-    <text x="296" y="28" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="0.4" fill="#5CE07D">LOCAL-FIRST APPS</text>
-    <text x="281" y="51" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', Arial, sans-serif" font-size="13" font-weight="600" fill="#F5F5F7">求职罗盘 · Desktop Workspace</text>
-
-    <!-- Pill 3 -->
-    <rect x="530" y="0" width="250" height="68" rx="16" fill="#161618" stroke="#2C2C2E" stroke-width="1"/>
-    <circle cx="549" cy="24" r="4.2" fill="#FF9F0A"/>
-    <text x="561" y="28" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="0.4" fill="#FFB84D">ROBOTICS &amp; CONTROL</text>
-    <text x="546" y="51" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', Arial, sans-serif" font-size="13" font-weight="600" fill="#F5F5F7">Sim-to-Real PPO · Acoustics</text>
-  </g>
+  <!-- Subtle Directional Arrow -->
+  <path d="M816 192L824 184M824 184H817.5M824 184V190.5" stroke="#2997FF" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
