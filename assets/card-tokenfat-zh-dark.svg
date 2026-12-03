@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="220" viewBox="0 0 880 220" fill="none" role="img" aria-label="tokenfat — AI 编程代理本地 Token 审计与主动防护 CLI">
+  <defs>
+    <linearGradient id="tf-b-zh-dark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#343438"/>
+      <stop offset="100%" stop-color="#232326"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="864" height="204" rx="24" fill="#161617" stroke="url(#tf-b-zh-dark)" stroke-width="1"/>
+
+  <!-- Eyebrow & Arrow -->
+  <text x="42" y="44" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="0.06em" fill="#86868B">旗舰工具 · NPM v0.5.0</text>
+  <path d="M832 42L840 34M840 34H833.5M840 34V40.5" stroke="#2997FF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Title -->
+  <text x="42" y="82" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="600" letter-spacing="-0.8" fill="#F5F5F7">tokenfat</text>
+
+  <!-- Description -->
+  <text x="42" y="112" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#A1A1A6">面向 AI 编程代理的本地 Token 审计与主动防护套件，</text>
+  <text x="42" y="133" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#A1A1A6">内置 PreToolUse 输出裁剪、缓存护栏与零依赖 MCP。</text>
+
+  <!-- CLI Capsule -->
+  <rect x="42" y="154" width="320" height="36" rx="11" fill="#0D0D0E" stroke="#262629" stroke-width="1"/>
+  <text x="58" y="176.5" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="500" fill="#86868B">$</text>
+  <text x="72" y="176.5" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="500" fill="#F5F5F7">npx tokenfat --cure</text>
+  <text x="378" y="176.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#86868B">TypeScript · MIT</text>
+
+  <!-- Right Keynote Metrics Inset -->
+  <rect x="546" y="50" width="296" height="140" rx="16" fill="#0D0D0E" stroke="#262629" stroke-width="1"/>
+
+  <!-- Top wide metric -->
+  <text x="568" y="92" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="600" letter-spacing="-0.8" fill="#F5F5F7">100%</text>
+  <text x="660" y="87" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#A1A1A6">纯本地 · 零联网</text>
+
+  <line x1="568" y1="112" x2="820" y2="112" stroke="#262629" stroke-width="1"/>
+  <line x1="694" y1="124" x2="694" y2="178" stroke="#262629" stroke-width="1"/>
+
+  <!-- Bottom left metric -->
+  <text x="568" y="152" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="600" letter-spacing="-0.6" fill="#F5F5F7">7</text>
+  <text x="568" y="172" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#86868B">支持客户端</text>
+
+  <!-- Bottom right metric -->
+  <text x="712" y="152" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="600" letter-spacing="-0.6" fill="#F5F5F7">$0</text>
+  <text x="712" y="172" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#86868B">大模型调用费</text>
+</svg>

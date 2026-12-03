@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="244" viewBox="0 0 440 244" fill="none" role="img" aria-label="careerplatform-local (求职罗盘) — Local-first campus recruiting desktop app">
+  <defs>
+    <linearGradient id="careerplatform-b-en-dark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#343438"/>
+      <stop offset="100%" stop-color="#232326"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="424" height="228" rx="24" fill="#161617" stroke="url(#careerplatform-b-en-dark)" stroke-width="1"/>
+
+  <!-- Eyebrow & Arrow -->
+  <text x="36" y="42" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.06em" fill="#86868B">DESKTOP APP · v2.3.2</text>
+  <path d="M394 40L402 32M402 32H395.5M402 32V38.5" stroke="#2997FF" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Signature Keynote Metric + Subtle Pill -->
+  <text x="36" y="88" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="600" letter-spacing="-0.9" fill="#F5F5F7">Local-First</text>
+  <rect x="336" y="65" width="68" height="24" rx="12" fill="#242427"/>
+  <text x="370.0" y="81" text-anchor="middle" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="500" fill="#A1A1A6">0 cloud</text>
+
+  <!-- Project Title -->
+  <text x="36" y="118" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600" letter-spacing="-0.3" fill="#F5F5F7">careerplatform-local<tspan dx="8" font-size="12.5" font-weight="400" letter-spacing="0" fill="#86868B">求职罗盘</tspan></text>
+
+  <!-- Two-line Factual Description -->
+  <text x="36" y="144" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#A1A1A6">Campus recruiting desktop app for macOS &amp; Win.</text>
+  <text x="36" y="164" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#A1A1A6">IMAP calendar sync, form autofill &amp; local Kanban.</text>
+
+  <!-- Hairline Footer -->
+  <line x1="36" y1="188" x2="404" y2="188" stroke="#262629" stroke-width="1"/>
+  <text x="36" y="214" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="400" fill="#86868B">Electron · Next.js 16 · Prisma</text>
+  <text x="404" y="214" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#86868B">Free · No account</text>
+</svg>

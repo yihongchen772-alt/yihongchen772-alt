@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="244" viewBox="0 0 880 244" fill="none" role="img" aria-label="Yihong Chen — National University of Singapore">
+  <defs>
+    <linearGradient id="hero-b-en-light" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E5E5EA"/>
+      <stop offset="100%" stop-color="#E5E5EA"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="864" height="228" rx="24" fill="#F5F5F7" stroke="url(#hero-b-en-light)" stroke-width="1"/>
+
+  <!-- Eyebrow -->
+  <text x="42" y="48" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.06em" fill="#86868B">NATIONAL UNIVERSITY OF SINGAPORE · SINGAPORE</text>
+
+  <!-- Primary Title -->
+  <text x="42" y="100" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="42" font-weight="600" letter-spacing="-1.3" fill="#1D1D1F">Yihong Chen</text>
+
+  <!-- Concise Engineering Statement -->
+  <text x="42" y="134" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" letter-spacing="-0.15" fill="#6E6E73">Local-first desktop apps, developer CLIs,</text>
+  <text x="42" y="156" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="400" letter-spacing="-0.15" fill="#6E6E73">and RL controllers for real hardware.</text>
+
+  <!-- Primary Apple Capsule Button + Stack -->
+  <rect x="42" y="180" width="216" height="34" rx="17" fill="#1D1D1F"/>
+  <text x="142.0" y="201.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#FFFFFF">yihongchen772-alt.github.io</text>
+  <path d="M236 200.5L242.5 194M242.5 194H237.2M242.5 194V199.3" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <text x="276" y="201.5" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="400" fill="#86868B">TypeScript · Python · MATLAB · C#</text>
+
+  <!-- Right Spec Sheet Inset -->
+  <rect x="602" y="32" width="240" height="180" rx="16" fill="#FFFFFF" stroke="#E5E5EA" stroke-width="1"/>
+  <text x="620" y="54" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="0.08em" fill="#86868B">FOCUS</text>
+  <text x="620" y="80" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#86868B">CLI &amp; MCP</text>
+  <text x="824" y="80" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="500" fill="#1D1D1F">tokenfat</text>
+  <line x1="620" y1="91" x2="824" y2="91" stroke="#E5E5EA" stroke-width="1"/>
+  <text x="620" y="112" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#86868B">Desktop</text>
+  <text x="824" y="112" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="500" fill="#1D1D1F">求职罗盘</text>
+  <line x1="620" y1="123" x2="824" y2="123" stroke="#E5E5EA" stroke-width="1"/>
+  <text x="620" y="144" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#86868B">Hardware RL</text>
+  <text x="824" y="144" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="500" fill="#1D1D1F">250 Hz PPO</text>
+  <line x1="620" y1="155" x2="824" y2="155" stroke="#E5E5EA" stroke-width="1"/>
+  <text x="620" y="176" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#86868B">Acoustics</text>
+  <text x="824" y="176" text-anchor="end" font-family="'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="500" fill="#1D1D1F">55.5 kHz</text>
+</svg>
