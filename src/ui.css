@@ -173,3 +173,4 @@ html[data-theme="dark"] .phone {
 .statusbar .sb { display: flex; gap: 5px; align-items: center; }
 .phone .page { display: block; width: 100%; }
 .nw { white-space: nowrap; }
+p { text-wrap: pretty; }

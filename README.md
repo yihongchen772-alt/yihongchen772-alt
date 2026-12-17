@@ -4,34 +4,34 @@
 
 <br><br>
 
-<a href="https://yihongchen772-alt.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-zh-dark.webp"><img alt="你好，我是陈奕宏：NUS 机械工程硕士，做运动控制和机器人强化学习，也写效率小工具。" src="./assets/hero-zh-light.webp" width="100%"></picture></a>
+<a href="https://yihongchen772-alt.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-zh-dark.webp"><img alt="你好，我是陈奕宏。NUS，控制方向。毕设是用强化学习控制一台真的倒立摆，平时也写点小工具。" src="./assets/hero-zh-light.webp" width="100%"></picture></a>
 
 </div>
 
-### 我写的软件
+### 写过的东西
 
-大多是被自己的麻烦逼出来的：找工作、用 AI、去健身房。
+都是先写给自己用的，用着还行才放上来。
 
 <p align="center">
-<a href="https://github.com/yihongchen772-alt/careerplatform-local"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/compass-zh-dark.webp"><img alt="求职罗盘：秋招桌面软件，读邮件排日历、网申一键填写、投递看板" src="./assets/compass-zh-light.webp" width="100%"></picture></a>
+<a href="https://github.com/yihongchen772-alt/careerplatform-local"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/compass-zh-dark.webp"><img alt="求职罗盘：秋招用的桌面软件，读招聘邮件排日历，帮你填网申表单" src="./assets/compass-zh-light.webp" width="100%"></picture></a>
 <br>
-<a href="https://github.com/yihongchen772-alt/qtimer"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/qtimer-zh-dark.webp"><img alt="QTimer：macOS 菜单栏小工具，定时开启 AI 额度窗口、限额后自动续跑" src="./assets/qtimer-zh-light.webp" width="49.8%"></picture></a><a href="https://github.com/yihongchen772-alt/tokenfat"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tokenfat-zh-dark.webp"><img alt="tokenfat：查出 AI 编程助手把 token 花在哪儿，并压缩冗长输出" src="./assets/tokenfat-zh-light.webp" width="49.8%"></picture></a>
+<a href="https://github.com/yihongchen772-alt/qtimer"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/qtimer-zh-dark.webp"><img alt="QTimer：macOS 菜单栏小工具，按时提前开好 AI 额度窗口，限额刷新后接着跑" src="./assets/qtimer-zh-light.webp" width="49.8%"></picture></a><a href="https://github.com/yihongchen772-alt/tokenfat"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/tokenfat-zh-dark.webp"><img alt="tokenfat：看 Claude Code 的 token 都花在哪，并把太长的输出压短" src="./assets/tokenfat-zh-light.webp" width="49.8%"></picture></a>
 <br>
-<a href="https://yihongchen772-alt.github.io/fitpilot/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/fitpilot-zh-dark.webp"><img alt="FitPilot：AI 健身教练网页 App" src="./assets/fitpilot-zh-light.webp" width="49.8%"></picture></a><a href="https://yihongchen772-alt.github.io/offer-maker/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/offer-zh-dark.webp"><img alt="给 TA 发一封 offer：生成“校招录用通知”样式的专属链接" src="./assets/offer-zh-light.webp" width="49.8%"></picture></a>
+<a href="https://yihongchen772-alt.github.io/fitpilot/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/fitpilot-zh-dark.webp"><img alt="FitPilot：会带练的健身网页" src="./assets/fitpilot-zh-light.webp" width="49.8%"></picture></a><a href="https://yihongchen772-alt.github.io/offer-maker/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/offer-zh-dark.webp"><img alt="给 TA 发一封 offer：生成一封仿校招录用通知的链接" src="./assets/offer-zh-light.webp" width="49.8%"></picture></a>
 </p>
 
 ### 研究
 
-在 NUS 做的控制与机器人学习。
+毕设，和一个小组项目。
 
 <p align="center">
-<a href="https://github.com/yihongchen772-alt/pendulum-ppo-sim2real"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pendulum-zh-dark.webp"><img alt="PPO 控制真实倒立摆：硕士课题，Sim-to-Real" src="./assets/pendulum-zh-light.webp" width="49.8%"></picture></a><a href="https://yihongchen772-alt.github.io/#research"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/peg-zh-dark.webp"><img alt="机械臂精密插孔：Isaac Lab 小组项目" src="./assets/peg-zh-light.webp" width="49.8%"></picture></a>
+<a href="https://github.com/yihongchen772-alt/pendulum-ppo-sim2real"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pendulum-zh-dark.webp"><img alt="PPO 控制真实倒立摆：毕设，Sim-to-Real" src="./assets/pendulum-zh-light.webp" width="49.8%"></picture></a><a href="https://yihongchen772-alt.github.io/#research"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/peg-zh-dark.webp"><img alt="机械臂精密插孔：Isaac Lab 小组项目" src="./assets/peg-zh-light.webp" width="49.8%"></picture></a>
 </p>
 
 ### 关于我
 
 <p align="center">
-<a href="https://yihongchen772-alt.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/about-zh-dark.webp"><img alt="关于我：NUS 机械工程硕士，2027 年 2 月毕业；本科东南大学；方向运动控制、机器人强化学习、具身智能" src="./assets/about-zh-light.webp" width="100%"></picture></a>
+<a href="https://yihongchen772-alt.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/about-zh-dark.webp"><img alt="关于我：新加坡国立大学，本科东南大学，做控制" src="./assets/about-zh-light.webp" width="100%"></picture></a>
 </p>
 
-<p align="center"><sub>还有：<a href="https://yihongchen772-alt.github.io/qiuzhao-study/">秋招刷题站</a>（运控算法岗的讲义和练习）&nbsp;·&nbsp; <a href="https://github.com/yihongchen772-alt?tab=repositories">全部仓库</a> &nbsp;·&nbsp; <a href="mailto:yihong.chen772@gmail.com">yihong.chen772@gmail.com</a></sub></p>
+<p align="center"><sub>准备运控面试时还整理了一个<a href="https://yihongchen772-alt.github.io/qiuzhao-study/">刷题站</a>。其他仓库都在<a href="https://github.com/yihongchen772-alt?tab=repositories">这里</a>，邮箱 <a href="mailto:yihong.chen772@gmail.com">yihong.chen772@gmail.com</a></sub></p>
