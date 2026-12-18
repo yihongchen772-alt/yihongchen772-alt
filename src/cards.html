@@ -18,7 +18,7 @@
   html[data-theme="dark"] .hero { background: #0a0c16; }
   .hero .wall { position: absolute; inset: 0; z-index: -1; }
   .hero .wall svg { width: 100%; height: 100%; display: block; }
-  .hero-text { position: absolute; left: 54px; top: 58px; width: 470px; }
+  .hero-text { position: absolute; left: 54px; top: 0; bottom: 16px; width: 470px; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; }
   .pill {
     display: inline-flex; align-items: center; gap: 8px;
     font-size: 13px; font-weight: 600; color: var(--text-2);
@@ -114,7 +114,7 @@
   .peg-art svg { width: 100%; height: 100%; display: block; }
 
   /* ================= 关于我 ================= */
-  .about { height: 330px; }
+  .about { height: 288px; }
   .about .me { position: absolute; left: 40px; top: 40px; width: 250px; }
   .about .avatar { width: 92px; height: 92px; border-radius: 50%; object-fit: cover; box-shadow: 0 0 0 3px var(--surface), 0 8px 20px -8px rgba(0,0,0,0.35); }
   .about .me h3 { margin: 16px 0 0; font-size: 26px; font-weight: 700; }
@@ -217,8 +217,6 @@
     <div class="hero-text">
       <div class="pill"><span class="dot"></span><span lang="zh">NUS · 控制方向 · 新加坡</span><span lang="en">NUS · Controls · Singapore</span></div>
       <h1><span lang="zh">你好，我是陈奕宏</span><span lang="en">Hi, I'm Yihong Chen</span></h1>
-      <p lang="zh">毕设做的是<wbr>用强化学习<wbr>控制一台<wbr><span class="nw">真的倒立摆</span>。<br>平时也写点小工具，基本都是<span class="nw">自己要用才写的</span>。</p>
-      <p lang="en">For my thesis I trained an RL policy to balance a real inverted pendulum. I also write small tools, mostly ones I needed&nbsp;myself.</p>
       <div class="chips">
         <span class="chip"><span lang="zh">控制</span><span lang="en">Controls</span></span>
         <span class="chip"><span lang="zh">强化学习</span><span lang="en">Reinforcement learning</span></span>
@@ -413,8 +411,6 @@
       <img class="avatar" src="img/avatar.jpg" alt="">
       <h3><span lang="zh">陈奕宏</span><span lang="en">Yihong Chen</span></h3>
       <div class="en"><span lang="zh">Yihong Chen</span><span lang="en">陈奕宏</span></div>
-      <p lang="zh">做控制的，平时也写点小软件，多半是为了让自己少干点重复的活。<span class="nw">有事发邮件就行</span>。</p>
-      <p lang="en">I do control, and I write small apps on the side, mostly so I don't have to do the same chore twice. Email is the easiest way to reach me.</p>
     </div>
     <div class="list">
       <div class="row"><span class="gi" style="background:#0a84ff"><svg><use href="#g-cap"/></svg></span><span class="k"><span lang="zh">学校</span><span lang="en">School</span></span><span class="v"><span lang="zh">新加坡国立大学</span><span lang="en">NUS</span></span></div>

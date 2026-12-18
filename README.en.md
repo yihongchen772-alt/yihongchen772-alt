@@ -4,13 +4,11 @@
 
 <br><br>
 
-<a href="https://yihongchen772-alt.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-en-dark.webp"><img alt="Hi, I'm Yihong Chen. Controls at NUS. For my thesis I trained an RL policy to balance a real pendulum, and I write small tools." src="./assets/hero-en-light.webp" width="100%"></picture></a>
+<a href="https://yihongchen772-alt.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-en-dark.webp"><img alt="Hi, I'm Yihong Chen. Controls at NUS." src="./assets/hero-en-light.webp" width="100%"></picture></a>
 
 </div>
 
 ### Things I've made
-
-I wrote all of these for myself first.
 
 <p align="center">
 <a href="https://github.com/yihongchen772-alt/careerplatform-local"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/compass-en-dark.webp"><img alt="求职罗盘 (careerplatform-local): job-hunting desktop app that reads emails into a calendar and fills application forms" src="./assets/compass-en-light.webp" width="100%"></picture></a>
@@ -21,8 +19,6 @@ I wrote all of these for myself first.
 </p>
 
 ### Research
-
-My thesis, plus a team project.
 
 <p align="center">
 <a href="https://github.com/yihongchen772-alt/pendulum-ppo-sim2real"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pendulum-en-dark.webp"><img alt="PPO on a real inverted pendulum: thesis, sim-to-real" src="./assets/pendulum-en-light.webp" width="49.8%"></picture></a><a href="https://yihongchen772-alt.github.io/#research"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/peg-en-dark.webp"><img alt="Precision peg-in-hole with a Franka arm in Isaac Lab: team project" src="./assets/peg-en-light.webp" width="49.8%"></picture></a>

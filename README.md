@@ -4,13 +4,11 @@
 
 <br><br>
 
-<a href="https://yihongchen772-alt.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-zh-dark.webp"><img alt="你好，我是陈奕宏。NUS，控制方向。毕设是用强化学习控制一台真的倒立摆，平时也写点小工具。" src="./assets/hero-zh-light.webp" width="100%"></picture></a>
+<a href="https://yihongchen772-alt.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-zh-dark.webp"><img alt="你好，我是陈奕宏。NUS，控制方向。" src="./assets/hero-zh-light.webp" width="100%"></picture></a>
 
 </div>
 
 ### 写过的东西
-
-都是先写给自己用的，用着还行才放上来。
 
 <p align="center">
 <a href="https://github.com/yihongchen772-alt/careerplatform-local"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/compass-zh-dark.webp"><img alt="求职罗盘：秋招用的桌面软件，读招聘邮件排日历，帮你填网申表单" src="./assets/compass-zh-light.webp" width="100%"></picture></a>
@@ -21,8 +19,6 @@
 </p>
 
 ### 研究
-
-毕设，和一个小组项目。
 
 <p align="center">
 <a href="https://github.com/yihongchen772-alt/pendulum-ppo-sim2real"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/pendulum-zh-dark.webp"><img alt="PPO 控制真实倒立摆：毕设，Sim-to-Real" src="./assets/pendulum-zh-light.webp" width="49.8%"></picture></a><a href="https://yihongchen772-alt.github.io/#research"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/peg-zh-dark.webp"><img alt="机械臂精密插孔：Isaac Lab 小组项目" src="./assets/peg-zh-light.webp" width="49.8%"></picture></a>
